@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "node": "^24.15.0"
+  },
+  "devDependencies": {
+    "cypress": "^15.14.0"
+  },
+  "name": "pro_cy_web_002",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
